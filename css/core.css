@@ -5,9 +5,8 @@
  * Licensed under MIT (https://github.com/twbs/bootstrap/blob/master/LICENSE)
  */
 /*! normalize.css v3.0.3 | MIT License | github.com/necolas/normalize.css */
-@import url(https://fonts.googleapis.com/css?family=Playfair+Display:400,400italic);
-@import url(https://fonts.googleapis.com/css?family=Heebo:400,300,500);
-@import url(https://fonts.googleapis.com/css?family=Montserrat:400,700);
+@import url(https://fonts.googleapis.com/css2?family=DM+Mono&display=swap);
+@import url(https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,300;0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap);
 
 :root {
 
@@ -17258,14 +17257,14 @@ body.no-lines .l3 {
 
 body {
   color: #000;
-  font-family: Heebo, Helvetica Neue, Helvetica, sans-serif
+  font-family: 'DM Sans', sans-serif
 }
 
 h1,
 h2,
 h3,
 h4 {
-  font-family: Playfair Display, Times New Roman, serif
+  font-family: 'DM Sans', sans-serif
 }
 
 h1.underline:after,

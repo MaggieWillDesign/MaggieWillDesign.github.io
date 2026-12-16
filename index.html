@@ -52,24 +52,45 @@
    
   </head>
   <body onload="updateTextElement()" class="smooth-transition">
-    <div class="container-fluid">
-      <header>
-        <div class="container">
-          <!-- <div class="col-md-3 logoimg"><a href="index.html" class="brand"></a></div> -->
+    <div class="container-fluid mw-page">
+      <!-- ===== HEADER / NAV START (copy this whole block to other pages; styles live in css/custom.css under "Header / Nav") ===== -->
+      <!-- Per page: 1) set --mw-nav-bg to the page color  2) set the page title text  3) move class="is-active" to the current link  4) fix image/link paths for subfolders -->
+      <nav class="mw-nav mw-nav--login" style="--mw-nav-bg:  rgba(0, 0, 0, 0.0);" aria-label="Main">
+      <!-- <nav class="mw-nav mw-nav--login" style="--mw-nav-bg: #E9FF70;" aria-label="Main"> -->
+      <!-- <nav class="mw-nav mw-nav--login" style="--mw-nav-bg: #fff;" aria-label="Main"> -->
+        <div class="mw-nav__inner">
+        <a href="index.html" class="mw-nav__brand" aria-label="Maggie Will Design home">
+          <img class="mw-logo mw-logo--light" src="images/logo.svg" alt="">
+          <img class="mw-logo mw-logo--light-hover" src="images/logohover.svg" alt="">
+          <img class="mw-logo mw-logo--dark" src="images/logo-dark.svg" alt="">
+          <img class="mw-logo mw-logo--dark-hover" src="images/logohover-dark.svg" alt="">
+        </a>
 
-          <div class="col-md-3 logo-cont"><a href="index.html" class="brand">
+        <span class="mw-nav__page">Maggie Will Design</span>
 
-            <!-- <img id="logo" alt="Maggie Will Design Logo" src="images/logo.svg">
-            <img class="hover-image" src="images/logohover.svg" alt="Hover Image">  -->
+        <ul class="mw-nav__links">
+          <li><a href="work.html" class="is-active">Work</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          <li><a href="#">Resume</a></li>
+        </ul>
 
-            <img id="logo" alt="Maggie Will Design Logo">
-            <img class="hover-image" src="images/logohover.svg" alt="Hover Image"> 
-          
-          </a>
-          </div>
-    
-         
-      </header>
+        <div class="mw-nav__utility">
+          <!-- Toggles html.dark (same class and cookie as the existing Customize panel) -->
+          <button type="button" class="mw-nav__theme" aria-label="Toggle light / dark mode">
+            <svg class="mw-icon-moon" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+            <svg class="mw-icon-sun" width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+          </button>
+        </div>
+        </div>
+      </nav>
+      <script>
+        $(document).on("click", ".mw-nav__theme", function () {
+          $("html").toggleClass("dark");
+          Cookies.set("dark", $("html").hasClass("dark") ? "true" : "false");
+        });
+      </script>
+      <!-- ===== HEADER / NAV END ===== -->
 
 
         <!-- video div -->
@@ -85,36 +106,100 @@
         </div> -->
 
 
-            <section class="hero text-center">
-              <div class="container">
-                <div class="row">
-                  <div class="col-md-6 col-md-offset-3">
-                    <h1> <span class="typed">Hello</span></h1>
-                    
-         
-                    <h4 class="" id="textElement"></h4>
-                    <h4 class="" id="linkElement"></h4>
-                    
-               
+      <!-- ===== LOGIN CONTENT START (styles in css/custom.css under "Login content") ===== -->
+      <section class="mw-content">
+        <div class="mw-login">
+          <h1 class="mw-hello"><span class="typed">Hello</span></h1>
+          <button type="button" class="mw-pause" aria-pressed="false">Pause greeting animation</button>
 
-                    <form id="form" action="" class="form row">
-                     
-                        <div class="tag">Please enter the password*</div>
-                        <!-- <div class="tag">Or get your password<a href="getpassword.html">&nbsphere &#8594;</a></div> -->
-                        <input required type="password" id="password-input" placeholder="Password" class="form-control">
-                        <button id="submit-button" class="btn btn-default">Submit</button>
-                        
-                      
-                    </form>        
+          <!-- Filled by updateTextElement() in params.js -->
+          <p class="mw-intro" id="textElement"></p>
+          <p class="mw-intro" id="linkElement"></p>
 
-                  
-                
-                  </div>
-                </div>
-              </div>
-            </section>
+          <form id="form" class="mw-form" onsubmit="return false;">
+            <label class="mw-form__label" for="password-input">Please enter your password*</label>
+            <div class="mw-field">
+              <input required type="password" id="password-input" class="mw-field__input" autocomplete="off">
+              <button type="button" class="mw-field__toggle" aria-label="Show password">
+                <svg class="mw-eye-off" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19m-6.72-1.07a3 3 0 1 1-4.24-4.24"/><path d="M1 1l22 22"/></svg>
+                <svg class="mw-eye" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+              </button>
+            </div>
+            <button type="submit" id="submit-button" class="mw-submit">
+              <span>Submit</span>
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+            </button>
+            <!-- <button type="button" class="mw-pause" aria-pressed="false">Pause animation</button> -->
+          </form>
+        </div>
+      </section>
+      <script>
+        $(function () { $(".typed").typed({ strings: ["Hello", "Hola", "こんにちは", "Ciao", "你好", "Hallo", "Merhaba", "안녕하세요", "Bonjour"], typeSpeed: 300, loop: true }); });
 
-      <script>$(function () { $(".typed").typed({ strings: ["Hello", "Hola", "こんにちは", "Ciao", "你好", "Hallo", "Merhaba", "안녕하세요", "Bonjour"], typeSpeed: 130, loop: true }); });</script>
+        // Pause / resume the typing animation (typed.js has no pause, so resume restarts the current word)
+        $(document).on("click", ".mw-pause", function () {
+          var typed = $(".typed").data("typed");
+          var pausing = this.getAttribute("aria-pressed") !== "true";
+          if (pausing) {
+            typed.stop = true;
+            clearTimeout(typed.timeout);
+          } else {
+            typed.stop = false;
+            $(".typed").text("");
+            typed.init();
+          }
+          this.setAttribute("aria-pressed", pausing);
+          $(".mw-hello").toggleClass("is-paused", pausing);
+          this.textContent = pausing ? "Play animation" : "Pause animation";
+        });
+
+        // Password visibility toggle
+        $(document).on("click", ".mw-field__toggle", function () {
+          var input = document.getElementById("password-input");
+          var show = input.type === "password";
+          input.type = show ? "text" : "password";
+          $(".mw-field").toggleClass("is-visible", show);
+          this.setAttribute("aria-label", show ? "Hide password" : "Show password");
+        });
+
+        // Emphasize the password in "... your password is X" as "→ X" (uses text nodes only, URL values are never parsed as HTML)
+        window.addEventListener("load", function () {
+          var el = document.getElementById("textElement");
+          var m = /^(.*password is):?\s*(.+)$/.exec(el.textContent);
+          if (m) {
+            el.textContent = m[1] + " → ";
+            var strong = document.createElement("strong");
+            strong.textContent = m[2];
+            el.appendChild(strong);
+          }
+
+          // Swap the "→" characters in the intro text for the same arrow icon as the Submit button
+          var arrow = document.querySelector(".mw-submit svg");
+          ["textElement", "linkElement"].forEach(function (id) {
+            var root = document.getElementById(id);
+            var walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
+            var nodes = [];
+            while (walker.nextNode()) nodes.push(walker.currentNode);
+            nodes.forEach(function (node) {
+              if (node.nodeValue.indexOf("\u2192") === -1) return;
+              var frag = document.createDocumentFragment();
+              node.nodeValue.split("\u2192").forEach(function (part, i) {
+                if (i > 0) {
+                  var icon = arrow.cloneNode(true);
+                  icon.setAttribute("class", "mw-arrow");
+                  icon.setAttribute("width", "0.8em");
+                  icon.setAttribute("height", "0.8em");
+                  icon.style.verticalAlign = "-0.05em";
+                  frag.appendChild(icon);
+                }
+                frag.appendChild(document.createTextNode(part));
+              });
+              node.parentNode.replaceChild(frag, node);
+            });
+          });
+        });
+      </script>
+      <!-- ===== LOGIN CONTENT END ===== -->
      
         <footer>
           <div class="container">
@@ -122,13 +207,10 @@
           </div>
         </footer>
 
-      <footer class="bottom">
-        <div class="container">
-          <div class="row">
-            <div class="col-md-12 text-center">&copy; <span id="year"></span> Maggie Will Design. All rights reserved. </a></div>
-            <!-- <div class="col-md-12 text-center">Unique Visitors since Jan 1, 2025: <span id="unique-visitors"></span></div> -->
-         
-          </div>
+      <footer class="bottom mw-footer">
+        <div class="mw-footer__inner">
+          <div class="mw-footer__text">&copy; <span id="year"></span> Maggie Will Design. All rights reserved.</div>
+          <!-- <div class="mw-footer__text">Unique Visitors since Jan 1, 2025: <span id="unique-visitors"></span></div> -->
         </div>
       </footer>
 

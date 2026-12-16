@@ -1,0 +1,536 @@
+/*-------------------------------
+
+    Custom stylesheet (custom.css)
+
+
+    --
+
+
+----------------------------*/
+
+.x1-bk {
+    
+    background-color: #F9EEEA;
+
+
+    
+}
+
+.x7-bk {
+    
+    background-color: rgba(136, 86, 80, 0.2);
+
+
+    
+}
+
+.x2-bk {
+    
+    background-color: #F5F0E6;
+
+}
+.x2new-bk {
+    
+    background-color:#EDEBE9;
+
+}
+
+.x3-bk {
+
+    /* lime green */
+    background-color: #F7FDF4;
+    /* electric green */
+    /* background-color: #F3FBF7; */
+    /* alt green */
+    /* background-color: #EDF5F3; */ 
+
+}
+
+.x4-bk {
+   
+    /* cardboard color */
+    background-color: #EAE7E1; 
+}
+.x5-bk {
+   /* momntum */
+    /* light gray */
+    /* background-color: #FAfAfA;  */
+
+    /* dark gray */
+     background-color: #CACBCE;  
+
+}
+
+.hidden {
+    visibility: hidden;
+}
+
+
+
+
+
+.moving-image-wrapper {
+    display: flex;
+    animation: moveImage 15s linear infinite;
+}
+
+ 
+ .moving-image {
+     max-width: 33.33%;
+   
+ }
+
+
+
+  @keyframes moveImage {
+      0% {
+          transform: translateX(0%);
+      }
+
+      100% {
+          transform: translateX(-200%);
+      }
+  }
+
+
+.altp {
+    margin-bottom: 8px;
+}
+
+.colp{
+    margin-right: 20px;
+}
+
+.extrsp {
+
+    margin-bottom: 40px;
+}
+
+.preview {
+    background-color: white;
+}
+
+.pr-image {
+    padding-right: 2%;
+}
+.pl-image {
+    padding-left: 2%;
+}
+
+/* .video-container {
+    visibility: hidden;
+    position: relative;
+    overflow: hidden;
+    padding-bottom: 56.25%;
+    /* Adjust this to your video's aspect ratio */
+/* }  */
+
+#scrollVideo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+}
+
+
+.accordion__body {
+    display: none;
+}
+
+.open-accordion .accordion__body {
+    display: block;
+}
+
+.arrow {
+    cursor: pointer;
+}
+
+
+.icon-rotated {
+    
+    transform: rotate(90deg);
+    /* transform: rotate(45deg); */
+    transition: transform 0.3s ease;
+    /* Rotate the icon 90 degrees (pointing down) */
+}
+
+.special-note {
+    font-family: Montserrat, Helvetica Neue, Helvetica, sans-serif;
+    font-size: .9em;
+    font-weight: 400;
+    /* padding: 0px 20px 0px 20px; */
+    /* text-align: left; */
+}
+
+.intro-dow {
+    font-family: Montserrat, Helvetica Neue, Helvetica, sans-serif;
+    font-size: .9em;
+    font-weight: 400;
+    /* padding: 0px 20px 0px 20px; */
+    /* text-align: left; */
+}
+
+.work-read {
+    font-family: Montserrat, Helvetica Neue, Helvetica, sans-serif;
+    font-size: 1em;
+    font-weight: 400;
+    text-align: left;
+
+
+}
+
+
+.role-title {
+    font-family: Montserrat, Helvetica Neue, Helvetica, sans-serif;
+    font-size: 1em;
+    font-weight: 600;
+    /* color: #000; */
+    color: #555;
+    text-align: left;
+    
+    /* color: #5D737E; */
+
+}
+
+.alth {
+    color: black;
+}
+
+.desc-title {
+    font-family: Montserrat, Helvetica Neue, Helvetica, sans-serif;
+    font-size: 1em;
+    font-weight: 500;
+    /* color: #000; */
+    color: #000;
+    /* opacity: .6; */
+    /* color: #555; */
+    text-align: left;
+    
+    /* color: #5D737E; */
+
+}
+
+.role-desc {
+    font-family: Montserrat, Helvetica Neue, Helvetica, sans-serif;
+    font-size: 1em;
+    font-weight: 400;
+    /* color: #555; */
+    color: #000;
+    opacity: .6;
+    
+    /* color: #5D737E; */
+
+}
+
+.d-process-list {
+    display: block;
+
+}
+
+.m-process-list {
+    display: none;
+
+}
+
+.icon-align{
+    display: flex;
+    align-items: center;
+}
+
+
+.icon-wrapper {
+    display: flex;
+    align-items: center;
+    /* Vertical center alignment */
+    justify-content: center;
+    /* Horizontal center alignment */
+}
+
+.arrow-icon {
+
+    
+    /* background-color: pink; */
+    vertical-align: middle;
+        /* Adjust vertical alignment */
+        /* margin-top: 5px; */
+} 
+
+
+
+.highlighted {
+    /* background-color: #DCFF69; */
+    background-color: rgba(220, 255, 105, 0.5);
+}
+
+.mvis {
+    display: none;
+}
+
+.dvis {
+    display: block;
+    
+}
+
+
+/* Style for the hover image */
+
+.logo-cont img {
+    /* Remove transition to prevent fading */
+    transition: none !important;
+}
+
+.logo-cont .hover-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    opacity: 0;
+    /* Remove transition to prevent fading */
+    transition: none !important;
+}
+
+/* Show the hover image on hover */
+.logo-cont:hover img {
+    opacity: 0;
+}
+
+.logo-cont:hover .hover-image {
+    opacity: 1;
+}
+
+/* Ensure no transition in dark mode */
+html.dark .logo-cont img {
+    transition: none !important;
+}
+
+html.dark .logo-cont .hover-image {
+    transition: none !important;
+}
+
+
+/* rounded corner image div */
+
+ .image-container {
+    border-radius: 24px;
+    /* You can adjust the value to control the roundness of the corners */
+    overflow: hidden;
+    /* This ensures that the image stays within the rounded corners */
+}
+
+.image-container img {
+    width: 100%;
+    /* Ensure the image takes the full width of the container */
+    height: auto;
+    /* Maintain the image's aspect ratio */
+}
+
+
+
+/* / GSAP footer test  */
+.gasp-site-main {
+    position: relative;
+    padding: 20px;
+    min-height: 200vh;
+    z-index: 100;
+    background-color: pink;
+}
+
+/* 1:1 video */
+
+.embed-responsive-1by1 {
+    padding-bottom: 100%;
+    /* 1:1 aspect ratio */
+}
+
+.embed-responsive-1by1 .embed-responsive-item {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* padding: 5px; */
+}
+
+.embed-pad-right {
+    padding-right: 5px;
+}
+
+.embed-pad-left {
+    padding-left: 5px;
+}
+
+
+ /* 9:16 video  */
+
+ .embed-responsive-9by16 {
+    position: relative;
+        /* padding-bottom: 177.78%; */
+    padding-bottom: 157.78%;
+        /* 16:9 aspect ratio */
+    height: 0;
+     
+     
+ }
+
+ .embed-responsive-9by16 .embed-responsive-item {
+     position: absolute;
+     top: 0;
+     left: 0;
+     width: 100%;
+     height: 100%;
+     padding: 0px 50px 0px 50px ;
+    
+ }
+
+
+
+
+/* Mobile */
+@media (max-width: 1000px) {
+
+.special-note {
+        
+        display: none;
+    }
+
+.pr-image {
+    padding-right: 0%;
+}
+
+.pl-image {
+    padding-left: 0%;
+}
+
+.d-process-list {
+    display: none;
+
+}
+.m-process-list {
+    display: block;
+    /* background: white; */
+
+}
+
+.content {
+    padding-right: 0px;
+    padding-left: 0px;
+
+}
+
+.copy {
+padding: 0px 30px 0px 30px;
+}
+
+.desc-title {
+    padding-left: 10px;
+}
+
+
+.arrow-icon {
+
+    /* background-color: pink; */
+    vertical-align: middle;
+    margin-left: 2px;
+    margin-bottom: 3px;
+    /* Adjust vertical alignment */
+    /* margin-top: 5px; */
+}
+
+.mvis {
+    display: block;
+}
+
+.dvis {
+    display: none;
+}
+
+/* .scroll-container {
+    max-height: 300px;
+
+    overflow-y: scroll;
+   
+} */
+
+/* .item-list {
+    list-style: none;
+    padding: 0;
+} */
+
+}
+
+
+
+/* scroll images mobile  */
+
+@media (max-width: 768px) {
+    .moving-image {
+        max-width: 100%;
+    }
+
+    .moving-image-wrapper {
+        animation: moveImage 10s linear infinite;
+        /* Adjust animation duration for smaller screens */
+    }
+
+
+.custom-fluid-container {
+    width: 100%;
+    /* padding-right: 15px;
+    padding-left: 15px; */
+    margin-right: auto;
+    margin-left: auto;
+}
+
+
+}
+
+  /* Timeout Pop Up */
+
+  .popup {
+      display: none;
+      /* Initially hidden */
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background-color: rgba(0, 0, 0, 0.5);
+      justify-content: center;
+      align-items: center;
+      z-index: 9999;
+  }
+
+  .popup-content {
+      background-color: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      text-align: center;
+      width: 80%;
+      max-width: 400px;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.3);
+  }
+
+  .popup-content h2 {
+      margin-top: 0;
+  }
+
+  .popup-content button {
+      margin: 10px;
+      padding: 10px 20px;
+      border: none;
+      border-radius: 5px;
+      background-color: #007BFF;
+      color: #fff;
+      cursor: pointer;
+      font-size: 16px;
+  }
+
+  .popup-content button:hover {
+      background-color: #0056b3;
+  }
+
+  @media (max-width: 600px) {
+      .popup-content {
+          width: 90%;
+      }
+  }
