@@ -1411,3 +1411,167 @@ padding: 0px 30px 0px 30px;
           width: 90%;
       }
   }
+
+/* About page styling to match the green portfolio treatment. */
+.mw-about-page .hero h1,
+.mw-about-page .content.copy h3,
+.mw-about-page .content.copy .mt-lg h3,
+.mw-about-page .content h4.alth {
+    color: var(--mw-case-heading);
+}
+
+.x2new-bk .content section.text-center,
+.x3-bk .content section.text-center,
+.x2-bk .content section.text-center,
+.x7-bk .content section.text-center,
+.x8-bk .content section.text-center {
+    text-align: left;
+}
+
+@media (min-width: 992px) {
+    .x2new-bk .content section.text-center .col-md-6.col-md-offset-3,
+    .x3-bk .content section.text-center .col-md-6.col-md-offset-3,
+    .x2-bk .content section.text-center .col-md-6.col-md-offset-3,
+    .x7-bk .content section.text-center .col-md-6.col-md-offset-3,
+    .x8-bk .content section.text-center .col-md-6.col-md-offset-3 {
+        width: 83.33333333%;
+        margin-left: 0;
+    }
+}
+
+.mw-about-page .content p,
+.mw-about-page .content h4:not(.alth),
+.mw-about-page .content li {
+    color: #000;
+}
+
+.mw-about-page .content.extrsp .gray-bg {
+    background: transparent;
+    border: 1px solid rgba(0, 0, 0, .55);
+}
+
+.mw-about-page .content.extrsp .mw-about-cta {
+    width: min(100%, 300px);
+    margin: 0 auto;
+    text-align: left;
+}
+
+.mw-about-page .content.extrsp .mw-about-cta h3,
+.mw-about-page .content.extrsp .mw-about-cta h3 a {
+    color: #000;
+}
+
+.mw-about-page .content.copy > .container.text-center > .row:first-child h3 {
+    text-align: left;
+}
+
+.mw-about-page .content.copy .form {
+    text-align: left;
+}
+
+.mw-about-page hr {
+    border: 0;
+    border-top: 1px solid rgba(0, 0, 0, .3);
+}
+
+.mw-about-page #form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    direction: ltr;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.mw-about-page #form > [class*="col-"] {
+    float: none;
+    width: auto;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.mw-about-page #form > .mw-about-field-name {
+    grid-column: 1;
+}
+
+.mw-about-page #form > .mw-about-field-email {
+    grid-column: 2;
+}
+
+.mw-about-page #form > .mw-about-field-message {
+    grid-column: 1 / -1;
+}
+
+.mw-about-page #send {
+    text-transform: none;
+}
+
+.mw-about-page #send:hover,
+.mw-about-page #send:focus,
+.mw-about-page #send:active {
+    background: var(--mw-case-button-hover);
+    color: #fff;
+}
+
+@media (max-width: 420px) {
+    .mw-about-page #form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mw-about-page #form > .mw-about-field-name,
+    .mw-about-page #form > .mw-about-field-email {
+        grid-column: 1;
+        width: 100%;
+    }
+}
+
+.mw-contact-page .hero h1 {
+    font-size: clamp(54px, 9vw, 112px);
+    height: auto;
+}
+
+.mw-contact-page #form {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+    direction: ltr;
+    margin-left: 0;
+    margin-right: 0;
+}
+
+.mw-contact-page #form > [class*="col-"] {
+    float: none;
+    width: auto;
+    min-width: 0;
+    padding-left: 0;
+    padding-right: 0;
+}
+
+.mw-contact-page #form > .mw-contact-field-name {
+    grid-column: 1;
+}
+
+.mw-contact-page #form > .mw-contact-field-email {
+    grid-column: 2;
+}
+
+.mw-contact-page #form > .mw-contact-field-message {
+    grid-column: 1 / -1;
+}
+
+.mw-contact-page #send {
+    text-transform: none;
+}
+
+@media (max-width: 420px) {
+    .mw-contact-page #form {
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .mw-contact-page #form > .mw-contact-field-name,
+    .mw-contact-page #form > .mw-contact-field-email {
+        grid-column: 1;
+        width: 100%;
+    }
+}
